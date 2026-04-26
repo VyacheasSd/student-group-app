@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.example.studentgroup.controller.GroupControllerTest
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.052 s - in com.example.studentgroup.controller.GroupControllerTest

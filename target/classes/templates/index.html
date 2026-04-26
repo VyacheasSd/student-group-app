@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru" xmlns:th="http://www.thymeleaf.org"
+      xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Информационная система - Студенческие группы</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .navbar-custom {
+            background-color: #2c3e50;
+        }
+        .hero-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 0;
+            margin-bottom: 40px;
+        }
+        .card-custom {
+            transition: transform 0.3s;
+            cursor: pointer;
+        }
+        .card-custom:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .welcome-text {
+            font-size: 1.2em;
+            margin-right: 20px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom">
+        <div class="container">
+            <a class="navbar-brand" href="/">📚 Студенческие группы</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/groups">Группы</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/specialities">Направления</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/qualifications">Квалификации</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/formeducations">Формы обучения</a>
+                    </li>
+                    <li class="nav-item">
+                        <form th:action="@{/logout}" method="post" class="d-inline">
+                            <span class="welcome-text" sec:authorize="isAuthenticated()">
+                                Привет, <span sec:authentication="name"></span>
+                            </span>
+                            <button type="submit" class="btn btn-outline-light btn-sm">Выйти</button>
+                        </form>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="hero-section">
+        <div class="container text-center">
+            <h1 class="display-4">Информационная система</h1>
+            <p class="lead">Управление студенческими группами учебного заведения</p>
+            <hr class="my-4" style="width: 50%; margin: auto; background-color: white;">
+            <p>Полный цикл управления данными о группах, направлениях подготовки, квалификациях и формах обучения</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3 mb-4">
+                <div class="card card-custom h-100" onclick="location.href='/groups'">
+                    <div class="card-body text-center">
+                        <h1 class="display-1">👥</h1>
+                        <h5 class="card-title">Студенческие группы</h5>
+                        <p class="card-text">Управление группами: просмотр, добавление, редактирование и удаление</p>
+                        <span class="badge bg-primary">CRUD операции</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="card card-custom h-100" onclick="location.href='/specialities'">
+                    <div class="card-body text-center">
+                        <h1 class="display-1">🎓</h1>
+                        <h5 class="card-title">Направления подготовки</h5>
+                        <p class="card-text">Управление направлениями подготовки бакалавров</p>
+                        <span class="badge bg-success">Справочник</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="card card-custom h-100" onclick="location.href='/qualifications'">
+                    <div class="card-body text-center">
+                        <h1 class="display-1">🏅</h1>
+                        <h5 class="card-title">Квалификации</h5>
+                        <p class="card-text">Управление квалификациями выпускников</p>
+                        <span class="badge bg-info">Справочник</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="card card-custom h-100" onclick="location.href='/formeducations'">
+                    <div class="card-body text-center">
+                        <h1 class="display-1">📖</h1>
+                        <h5 class="card-title">Формы обучения</h5>
+                        <p class="card-text">Управление формами обучения студентов</p>
+                        <span class="badge bg-warning">Справочник</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-4 mb-5">
+            <div class="col-12">
+                <div class="alert alert-info">
+                    <strong>📊 Статистика системы:</strong> Вы можете просматривать, добавлять, редактировать и удалять данные во всех разделах.
+                    Для изменения данных необходимы права администратора.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3 mt-4">
+        <p class="mb-0">© 2024 Информационная система управления студенческими группами. Все права защищены.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

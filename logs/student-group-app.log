@@ -1,0 +1,2359 @@
+2026-04-25 17:32:05 - Starting GroupControllerTest using Java 21.0.2 with PID 7644 (started by Dodik in E:\idea_projects\student-group-app)
+2026-04-25 17:32:05 - Running with Spring Boot v3.1.5, Spring v6.0.13
+2026-04-25 17:32:05 - No active profile set, falling back to 1 default profile: "default"
+2026-04-25 17:32:06 - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'groupController': Unsatisfied dependency expressed through field 'qualificationService': No qualifying bean of type 'com.example.studentgroup.service.QualificationService' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {@org.springframework.beans.factory.annotation.Autowired(required=true)}
+2026-04-25 17:32:06 - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-04-25 17:32:06 - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Field qualificationService in com.example.studentgroup.controller.GroupController required a bean of type 'com.example.studentgroup.service.QualificationService' that could not be found.
+
+The injection point has the following annotations:
+	- @org.springframework.beans.factory.annotation.Autowired(required=true)
+
+
+Action:
+
+Consider defining a bean of type 'com.example.studentgroup.service.QualificationService' in your configuration.
+
+2026-04-25 17:32:06 - Caught exception while allowing TestExecutionListener [org.springframework.boot.test.mock.mockito.MockitoTestExecutionListener] to prepare test instance [com.example.studentgroup.controller.GroupControllerTest@257f30f7]
+java.lang.IllegalStateException: Failed to load ApplicationContext for [WebMergedContextConfiguration@7aded903 testClass = com.example.studentgroup.controller.GroupControllerTest, locations = [], classes = [com.example.studentgroup.StudentGroupApplication], contextInitializerClasses = [], activeProfiles = [], propertySourceLocations = [], propertySourceProperties = ["org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTestContextBootstrapper=true"], contextCustomizers = [[ImportsContextCustomizer@2db86a7c key = [org.springframework.boot.autoconfigure.task.TaskExecutionAutoConfiguration, org.springframework.boot.autoconfigure.cache.CacheAutoConfiguration, org.springframework.boot.autoconfigure.web.servlet.HttpEncodingAutoConfiguration, org.springframework.boot.autoconfigure.validation.ValidationAutoConfiguration, org.springframework.boot.autoconfigure.context.MessageSourceAutoConfiguration, org.springframework.boot.autoconfigure.hateoas.HypermediaAutoConfiguration, org.springframework.boot.autoconfigure.data.web.SpringDataWebAutoConfiguration, org.springframework.boot.autoconfigure.jackson.JacksonAutoConfiguration, org.springframework.boot.test.autoconfigure.web.reactive.WebTestClientAutoConfiguration, org.springframework.boot.autoconfigure.web.servlet.error.ErrorMvcAutoConfiguration, org.springframework.boot.test.autoconfigure.web.servlet.MockMvcAutoConfiguration, org.springframework.boot.autoconfigure.security.servlet.SecurityAutoConfiguration, org.springframework.boot.autoconfigure.security.servlet.SecurityFilterAutoConfiguration, org.springframework.boot.autoconfigure.http.HttpMessageConvertersAutoConfiguration, org.springframework.boot.autoconfigure.security.oauth2.client.servlet.OAuth2ClientAutoConfiguration, org.springframework.boot.test.autoconfigure.web.servlet.MockMvcSecurityConfiguration, org.springframework.boot.test.autoconfigure.web.servlet.MockMvcWebClientAutoConfiguration, org.springframework.boot.test.autoconfigure.web.servlet.MockMvcWebDriverAutoConfiguration, org.springframework.boot.autoconfigure.thymeleaf.ThymeleafAutoConfiguration, org.springframework.boot.autoconfigure.gson.GsonAutoConfiguration, org.springframework.boot.autoconfigure.jsonb.JsonbAutoConfiguration, org.springframework.boot.autoconfigure.freemarker.FreeMarkerAutoConfiguration, org.springframework.boot.autoconfigure.web.servlet.WebMvcAutoConfiguration, org.springframework.boot.autoconfigure.security.servlet.UserDetailsServiceAutoConfiguration, org.springframework.boot.autoconfigure.security.oauth2.resource.servlet.OAuth2ResourceServerAutoConfiguration, org.springframework.boot.autoconfigure.groovy.template.GroovyTemplateAutoConfiguration, org.springframework.boot.autoconfigure.mustache.MustacheAutoConfiguration]], org.springframework.boot.test.context.filter.ExcludeFilterContextCustomizer@42b3b079, org.springframework.boot.test.json.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer@bb9e6dc, org.springframework.boot.test.mock.mockito.MockitoContextCustomizer@852a6f44, org.springframework.boot.test.autoconfigure.OverrideAutoConfigurationContextCustomizerFactory$DisableAutoConfigurationContextCustomizer@53b7f657, org.springframework.boot.test.autoconfigure.actuate.observability.ObservabilityContextCustomizerFactory$DisableObservabilityContextCustomizer@1f, org.springframework.boot.test.autoconfigure.filter.TypeExcludeFiltersContextCustomizer@7f3c326, org.springframework.boot.test.autoconfigure.properties.PropertyMappingContextCustomizer@28887216, org.springframework.boot.test.autoconfigure.web.servlet.WebDriverContextCustomizer@147a5d08, org.springframework.boot.test.context.SpringBootTestAnnotation@c5cc05f5], resourceBasePath = "src/main/webapp", contextLoader = org.springframework.boot.test.context.SpringBootContextLoader, parent = null]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:143)
+	at org.springframework.test.context.support.DefaultTestContext.getApplicationContext(DefaultTestContext.java:127)
+	at org.springframework.boot.test.mock.mockito.MockitoTestExecutionListener.postProcessFields(MockitoTestExecutionListener.java:110)
+	at org.springframework.boot.test.mock.mockito.MockitoTestExecutionListener.injectFields(MockitoTestExecutionListener.java:94)
+	at org.springframework.boot.test.mock.mockito.MockitoTestExecutionListener.prepareTestInstance(MockitoTestExecutionListener.java:61)
+	at org.springframework.test.context.TestContextManager.prepareTestInstance(TestContextManager.java:241)
+	at org.springframework.test.context.junit.jupiter.SpringExtension.postProcessTestInstance(SpringExtension.java:138)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$10(ClassBasedTestDescriptor.java:377)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.executeAndMaskThrowable(ClassBasedTestDescriptor.java:382)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$11(ClassBasedTestDescriptor.java:377)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.StreamSpliterators$WrappingSpliterator.forEachRemaining(StreamSpliterators.java:310)
+	at java.base/java.util.stream.Streams$ConcatSpliterator.forEachRemaining(Streams.java:735)
+	at java.base/java.util.stream.Streams$ConcatSpliterator.forEachRemaining(Streams.java:734)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.invokeTestInstancePostProcessors(ClassBasedTestDescriptor.java:376)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$instantiateAndPostProcessTestInstance$6(ClassBasedTestDescriptor.java:289)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.instantiateAndPostProcessTestInstance(ClassBasedTestDescriptor.java:288)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$4(ClassBasedTestDescriptor.java:278)
+	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$5(ClassBasedTestDescriptor.java:277)
+	at org.junit.jupiter.engine.execution.TestInstancesProvider.getTestInstances(TestInstancesProvider.java:31)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$prepare$0(TestMethodTestDescriptor.java:105)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:104)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:68)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$prepare$2(NodeTestTask.java:123)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.prepare(NodeTestTask.java:123)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:147)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:127)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:90)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:55)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:102)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:54)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:114)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:86)
+	at org.junit.platform.launcher.core.DefaultLauncherSession$DelegatingLauncher.execute(DefaultLauncherSession.java:86)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:50)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'groupController': Unsatisfied dependency expressed through field 'qualificationService': No qualifying bean of type 'com.example.studentgroup.service.QualificationService' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {@org.springframework.beans.factory.annotation.Autowired(required=true)}
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.resolveFieldValue(AutowiredAnnotationBeanPostProcessor.java:767)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.inject(AutowiredAnnotationBeanPostProcessor.java:747)
+	at org.springframework.beans.factory.annotation.InjectionMetadata.inject(InjectionMetadata.java:145)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:492)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1416)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:597)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:520)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:325)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:323)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:199)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:973)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:950)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:616)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:738)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:440)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:316)
+	at org.springframework.boot.test.context.SpringBootContextLoader.lambda$loadContext$3(SpringBootContextLoader.java:137)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:58)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:46)
+	at org.springframework.boot.SpringApplication.withHook(SpringApplication.java:1406)
+	at org.springframework.boot.test.context.SpringBootContextLoader$ContextLoaderHook.run(SpringBootContextLoader.java:545)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:137)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:108)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContextInternal(DefaultCacheAwareContextLoaderDelegate.java:187)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:119)
+	... 74 common frames omitted
+Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException: No qualifying bean of type 'com.example.studentgroup.service.QualificationService' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {@org.springframework.beans.factory.annotation.Autowired(required=true)}
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.raiseNoMatchingBeanFound(DefaultListableBeanFactory.java:1824)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1383)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1337)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.resolveFieldValue(AutowiredAnnotationBeanPostProcessor.java:764)
+	... 99 common frames omitted
+2026-04-25 17:32:06 - Starting GroupControllerTest using Java 21.0.2 with PID 7644 (started by Dodik in E:\idea_projects\student-group-app)
+2026-04-25 17:32:06 - Running with Spring Boot v3.1.5, Spring v6.0.13
+2026-04-25 17:32:06 - No active profile set, falling back to 1 default profile: "default"
+2026-04-25 17:32:06 - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'groupController': Unsatisfied dependency expressed through field 'qualificationService': No qualifying bean of type 'com.example.studentgroup.service.QualificationService' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {@org.springframework.beans.factory.annotation.Autowired(required=true)}
+2026-04-25 17:32:06 - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-04-25 17:32:06 - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Field qualificationService in com.example.studentgroup.controller.GroupController required a bean of type 'com.example.studentgroup.service.QualificationService' that could not be found.
+
+The injection point has the following annotations:
+	- @org.springframework.beans.factory.annotation.Autowired(required=true)
+
+
+Action:
+
+Consider defining a bean of type 'com.example.studentgroup.service.QualificationService' in your configuration.
+
+2026-04-25 17:32:06 - Caught exception while allowing TestExecutionListener [org.springframework.boot.test.mock.mockito.MockitoTestExecutionListener] to prepare test instance [com.example.studentgroup.controller.GroupControllerTest@35e74e08]
+java.lang.IllegalStateException: Failed to load ApplicationContext for [WebMergedContextConfiguration@7aded903 testClass = com.example.studentgroup.controller.GroupControllerTest, locations = [], classes = [com.example.studentgroup.StudentGroupApplication], contextInitializerClasses = [], activeProfiles = [], propertySourceLocations = [], propertySourceProperties = ["org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTestContextBootstrapper=true"], contextCustomizers = [[ImportsContextCustomizer@2db86a7c key = [org.springframework.boot.autoconfigure.task.TaskExecutionAutoConfiguration, org.springframework.boot.autoconfigure.cache.CacheAutoConfiguration, org.springframework.boot.autoconfigure.web.servlet.HttpEncodingAutoConfiguration, org.springframework.boot.autoconfigure.validation.ValidationAutoConfiguration, org.springframework.boot.autoconfigure.context.MessageSourceAutoConfiguration, org.springframework.boot.autoconfigure.hateoas.HypermediaAutoConfiguration, org.springframework.boot.autoconfigure.data.web.SpringDataWebAutoConfiguration, org.springframework.boot.autoconfigure.jackson.JacksonAutoConfiguration, org.springframework.boot.test.autoconfigure.web.reactive.WebTestClientAutoConfiguration, org.springframework.boot.autoconfigure.web.servlet.error.ErrorMvcAutoConfiguration, org.springframework.boot.test.autoconfigure.web.servlet.MockMvcAutoConfiguration, org.springframework.boot.autoconfigure.security.servlet.SecurityAutoConfiguration, org.springframework.boot.autoconfigure.security.servlet.SecurityFilterAutoConfiguration, org.springframework.boot.autoconfigure.http.HttpMessageConvertersAutoConfiguration, org.springframework.boot.autoconfigure.security.oauth2.client.servlet.OAuth2ClientAutoConfiguration, org.springframework.boot.test.autoconfigure.web.servlet.MockMvcSecurityConfiguration, org.springframework.boot.test.autoconfigure.web.servlet.MockMvcWebClientAutoConfiguration, org.springframework.boot.test.autoconfigure.web.servlet.MockMvcWebDriverAutoConfiguration, org.springframework.boot.autoconfigure.thymeleaf.ThymeleafAutoConfiguration, org.springframework.boot.autoconfigure.gson.GsonAutoConfiguration, org.springframework.boot.autoconfigure.jsonb.JsonbAutoConfiguration, org.springframework.boot.autoconfigure.freemarker.FreeMarkerAutoConfiguration, org.springframework.boot.autoconfigure.web.servlet.WebMvcAutoConfiguration, org.springframework.boot.autoconfigure.security.servlet.UserDetailsServiceAutoConfiguration, org.springframework.boot.autoconfigure.security.oauth2.resource.servlet.OAuth2ResourceServerAutoConfiguration, org.springframework.boot.autoconfigure.groovy.template.GroovyTemplateAutoConfiguration, org.springframework.boot.autoconfigure.mustache.MustacheAutoConfiguration]], org.springframework.boot.test.context.filter.ExcludeFilterContextCustomizer@42b3b079, org.springframework.boot.test.json.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer@bb9e6dc, org.springframework.boot.test.mock.mockito.MockitoContextCustomizer@852a6f44, org.springframework.boot.test.autoconfigure.OverrideAutoConfigurationContextCustomizerFactory$DisableAutoConfigurationContextCustomizer@53b7f657, org.springframework.boot.test.autoconfigure.actuate.observability.ObservabilityContextCustomizerFactory$DisableObservabilityContextCustomizer@1f, org.springframework.boot.test.autoconfigure.filter.TypeExcludeFiltersContextCustomizer@7f3c326, org.springframework.boot.test.autoconfigure.properties.PropertyMappingContextCustomizer@28887216, org.springframework.boot.test.autoconfigure.web.servlet.WebDriverContextCustomizer@147a5d08, org.springframework.boot.test.context.SpringBootTestAnnotation@c5cc05f5], resourceBasePath = "src/main/webapp", contextLoader = org.springframework.boot.test.context.SpringBootContextLoader, parent = null]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:143) ~[spring-test-6.0.13.jar:6.0.13]
+	at org.springframework.test.context.support.DefaultTestContext.getApplicationContext(DefaultTestContext.java:127) ~[spring-test-6.0.13.jar:6.0.13]
+	at org.springframework.boot.test.mock.mockito.MockitoTestExecutionListener.postProcessFields(MockitoTestExecutionListener.java:110) ~[spring-boot-test-3.1.5.jar:3.1.5]
+	at org.springframework.boot.test.mock.mockito.MockitoTestExecutionListener.injectFields(MockitoTestExecutionListener.java:94) ~[spring-boot-test-3.1.5.jar:3.1.5]
+	at org.springframework.boot.test.mock.mockito.MockitoTestExecutionListener.prepareTestInstance(MockitoTestExecutionListener.java:61) ~[spring-boot-test-3.1.5.jar:3.1.5]
+	at org.springframework.test.context.TestContextManager.prepareTestInstance(TestContextManager.java:241) ~[spring-test-6.0.13.jar:6.0.13]
+	at org.springframework.test.context.junit.jupiter.SpringExtension.postProcessTestInstance(SpringExtension.java:138) ~[spring-test-6.0.13.jar:6.0.13]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$10(ClassBasedTestDescriptor.java:377) ~[junit-jupiter-engine-5.9.3.jar:5.9.3]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.executeAndMaskThrowable(ClassBasedTestDescriptor.java:382) ~[junit-jupiter-engine-5.9.3.jar:5.9.3]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$11(ClassBasedTestDescriptor.java:377) ~[junit-jupiter-engine-5.9.3.jar:5.9.3]
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179) ~[na:na]
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) ~[na:na]
+	at java.base/java.util.stream.StreamSpliterators$WrappingSpliterator.forEachRemaining(StreamSpliterators.java:310) ~[na:na]
+	at java.base/java.util.stream.Streams$ConcatSpliterator.forEachRemaining(Streams.java:735) ~[na:na]
+	at java.base/java.util.stream.Streams$ConcatSpliterator.forEachRemaining(Streams.java:734) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762) ~[na:na]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.invokeTestInstancePostProcessors(ClassBasedTestDescriptor.java:376) ~[junit-jupiter-engine-5.9.3.jar:5.9.3]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$instantiateAndPostProcessTestInstance$6(ClassBasedTestDescriptor.java:289) ~[junit-jupiter-engine-5.9.3.jar:5.9.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.instantiateAndPostProcessTestInstance(ClassBasedTestDescriptor.java:288) ~[junit-jupiter-engine-5.9.3.jar:5.9.3]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$4(ClassBasedTestDescriptor.java:278) ~[junit-jupiter-engine-5.9.3.jar:5.9.3]
+	at java.base/java.util.Optional.orElseGet(Optional.java:364) ~[na:na]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$5(ClassBasedTestDescriptor.java:277) ~[junit-jupiter-engine-5.9.3.jar:5.9.3]
+	at org.junit.jupiter.engine.execution.TestInstancesProvider.getTestInstances(TestInstancesProvider.java:31) ~[junit-jupiter-engine-5.9.3.jar:5.9.3]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$prepare$0(TestMethodTestDescriptor.java:105) ~[junit-jupiter-engine-5.9.3.jar:5.9.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:104) ~[junit-jupiter-engine-5.9.3.jar:5.9.3]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:68) ~[junit-jupiter-engine-5.9.3.jar:5.9.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$prepare$2(NodeTestTask.java:123) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.prepare(NodeTestTask.java:123) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:90) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596) ~[na:na]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596) ~[na:na]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54) ~[junit-platform-engine-1.9.3.jar:1.9.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:147) ~[junit-platform-launcher-1.9.3.jar:1.9.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:127) ~[junit-platform-launcher-1.9.3.jar:1.9.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:90) ~[junit-platform-launcher-1.9.3.jar:1.9.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:55) ~[junit-platform-launcher-1.9.3.jar:1.9.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:102) ~[junit-platform-launcher-1.9.3.jar:1.9.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:54) ~[junit-platform-launcher-1.9.3.jar:1.9.3]
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:114) ~[junit-platform-launcher-1.9.3.jar:1.9.3]
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:86) ~[junit-platform-launcher-1.9.3.jar:1.9.3]
+	at org.junit.platform.launcher.core.DefaultLauncherSession$DelegatingLauncher.execute(DefaultLauncherSession.java:86) ~[junit-platform-launcher-1.9.3.jar:1.9.3]
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:50) ~[surefire-junit-platform-3.0.0.jar:3.0.0]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184) ~[surefire-junit-platform-3.0.0.jar:3.0.0]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148) ~[surefire-junit-platform-3.0.0.jar:3.0.0]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122) ~[surefire-junit-platform-3.0.0.jar:3.0.0]
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385) ~[surefire-booter-3.0.0.jar:3.0.0]
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162) ~[surefire-booter-3.0.0.jar:3.0.0]
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507) ~[surefire-booter-3.0.0.jar:3.0.0]
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495) ~[surefire-booter-3.0.0.jar:3.0.0]
+Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'groupController': Unsatisfied dependency expressed through field 'qualificationService': No qualifying bean of type 'com.example.studentgroup.service.QualificationService' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {@org.springframework.beans.factory.annotation.Autowired(required=true)}
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.resolveFieldValue(AutowiredAnnotationBeanPostProcessor.java:767) ~[spring-beans-6.0.13.jar:6.0.13]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.inject(AutowiredAnnotationBeanPostProcessor.java:747) ~[spring-beans-6.0.13.jar:6.0.13]
+	at org.springframework.beans.factory.annotation.InjectionMetadata.inject(InjectionMetadata.java:145) ~[spring-beans-6.0.13.jar:6.0.13]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:492) ~[spring-beans-6.0.13.jar:6.0.13]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1416) ~[spring-beans-6.0.13.jar:6.0.13]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:597) ~[spring-beans-6.0.13.jar:6.0.13]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:520) ~[spring-beans-6.0.13.jar:6.0.13]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:325) ~[spring-beans-6.0.13.jar:6.0.13]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-6.0.13.jar:6.0.13]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:323) ~[spring-beans-6.0.13.jar:6.0.13]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:199) ~[spring-beans-6.0.13.jar:6.0.13]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:973) ~[spring-beans-6.0.13.jar:6.0.13]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:950) ~[spring-context-6.0.13.jar:6.0.13]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:616) ~[spring-context-6.0.13.jar:6.0.13]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:738) ~[spring-boot-3.1.5.jar:3.1.5]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:440) ~[spring-boot-3.1.5.jar:3.1.5]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:316) ~[spring-boot-3.1.5.jar:3.1.5]
+	at org.springframework.boot.test.context.SpringBootContextLoader.lambda$loadContext$3(SpringBootContextLoader.java:137) ~[spring-boot-test-3.1.5.jar:3.1.5]
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:58) ~[spring-core-6.0.13.jar:6.0.13]
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:46) ~[spring-core-6.0.13.jar:6.0.13]
+	at org.springframework.boot.SpringApplication.withHook(SpringApplication.java:1406) ~[spring-boot-3.1.5.jar:3.1.5]
+	at org.springframework.boot.test.context.SpringBootContextLoader$ContextLoaderHook.run(SpringBootContextLoader.java:545) ~[spring-boot-test-3.1.5.jar:3.1.5]
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:137) ~[spring-boot-test-3.1.5.jar:3.1.5]
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:108) ~[spring-boot-test-3.1.5.jar:3.1.5]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContextInternal(DefaultCacheAwareContextLoaderDelegate.java:187) ~[spring-test-6.0.13.jar:6.0.13]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:119) ~[spring-test-6.0.13.jar:6.0.13]
+	... 74 common frames omitted
+Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException: No qualifying bean of type 'com.example.studentgroup.service.QualificationService' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {@org.springframework.beans.factory.annotation.Autowired(required=true)}
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.raiseNoMatchingBeanFound(DefaultListableBeanFactory.java:1824) ~[spring-beans-6.0.13.jar:6.0.13]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1383) ~[spring-beans-6.0.13.jar:6.0.13]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1337) ~[spring-beans-6.0.13.jar:6.0.13]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.resolveFieldValue(AutowiredAnnotationBeanPostProcessor.java:764) ~[spring-beans-6.0.13.jar:6.0.13]
+	... 99 common frames omitted
+2026-04-25 17:32:06 - Could not detect default configuration classes for test class [com.example.studentgroup.IntegrationTest]: IntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-04-25 17:32:06 - Found @SpringBootConfiguration com.example.studentgroup.StudentGroupApplication for test class com.example.studentgroup.IntegrationTest
+2026-04-25 17:32:06 - Starting IntegrationTest using Java 21.0.2 with PID 7644 (started by Dodik in E:\idea_projects\student-group-app)
+2026-04-25 17:32:06 - Running with Spring Boot v3.1.5, Spring v6.0.13
+2026-04-25 17:32:06 - No active profile set, falling back to 1 default profile: "default"
+2026-04-25 17:32:06 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-25 17:32:06 - Finished Spring Data repository scanning in 39 ms. Found 4 JPA repository interfaces.
+2026-04-25 17:32:07 - Tomcat initialized with port(s): 0 (http)
+2026-04-25 17:32:07 - Starting service [Tomcat]
+2026-04-25 17:32:07 - Starting Servlet engine: [Apache Tomcat/10.1.15]
+2026-04-25 17:32:07 - Initializing Spring embedded WebApplicationContext
+2026-04-25 17:32:07 - Root WebApplicationContext: initialization completed in 828 ms
+2026-04-25 17:32:07 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-25 17:32:07 - HHH000412: Hibernate ORM core version 6.2.13.Final
+2026-04-25 17:32:07 - HHH000406: Using bytecode reflection optimizer
+2026-04-25 17:32:07 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-25 17:32:07 - HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-25 17:32:07 - HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2026-04-25 17:32:08 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-25 17:32:08 - HikariPool-1 - Starting...
+2026-04-25 17:32:08 - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5482b32a
+2026-04-25 17:32:08 - HikariPool-1 - Start completed.
+2026-04-25 17:32:08 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-25 17:32:08 - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-25 17:32:09 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-25 17:32:09 - Adding welcome page template: index
+2026-04-25 17:32:09 - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@1ae11dd3, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@79ae2d13, org.springframework.security.web.context.SecurityContextHolderFilter@a632ae0, org.springframework.security.web.header.HeaderWriterFilter@891f18f, org.springframework.security.web.csrf.CsrfFilter@685783b1, org.springframework.security.web.authentication.logout.LogoutFilter@370c9681, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@63100783, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@61c8139a, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@4796ae58, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@7ce87f9d, org.springframework.security.web.access.ExceptionTranslationFilter@71590f85, org.springframework.security.web.access.intercept.AuthorizationFilter@7cc7769d]
+2026-04-25 17:32:09 - Tomcat started on port(s): 56996 (http) with context path ''
+2026-04-25 17:32:09 - Started IntegrationTest in 3.281 seconds (process running for 5.678)
+2026-04-25 17:32:09 - 
+    /* insert for
+        com.example.studentgroup.model.Speciality */insert 
+    into
+        specialities (name_speciality,profile) 
+    values
+        (?,?)
+2026-04-25 17:32:09 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:32:10 - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-25 17:32:10 - Initializing Servlet 'dispatcherServlet'
+2026-04-25 17:32:10 - Completed initialization in 1 ms
+2026-04-25 17:32:10 - Securing GET /
+2026-04-25 17:32:10 - Set SecurityContextHolder to anonymous SecurityContext
+2026-04-25 17:32:10 - Redirecting to http://localhost:56996/login
+2026-04-25 17:32:10 - Securing GET /login
+2026-04-25 17:32:10 - Secured GET /login
+2026-04-25 17:32:10 - Set SecurityContextHolder to anonymous SecurityContext
+2026-04-25 17:32:10 - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-25 17:32:10 - HikariPool-1 - Shutdown initiated...
+2026-04-25 17:32:10 - HikariPool-1 - Shutdown completed.
+2026-04-25 17:33:31 - Starting GroupControllerTest using Java 21.0.2 with PID 4040 (started by Dodik in E:\idea_projects\student-group-app)
+2026-04-25 17:33:31 - Running with Spring Boot v3.1.5, Spring v6.0.13
+2026-04-25 17:33:31 - No active profile set, falling back to 1 default profile: "default"
+2026-04-25 17:33:33 - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@4e5c8ef3, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@60928a61, org.springframework.security.web.context.SecurityContextHolderFilter@3ca17943, org.springframework.security.web.header.HeaderWriterFilter@74a58a06, org.springframework.security.web.csrf.CsrfFilter@1c7cd434, org.springframework.security.web.authentication.logout.LogoutFilter@2755617b, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@6009cd34, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@5170bc02, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@3bd08435, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@27358a19, org.springframework.security.web.access.ExceptionTranslationFilter@4c5406b, org.springframework.security.web.access.intercept.AuthorizationFilter@1b0e031b]
+2026-04-25 17:33:33 - Adding welcome page template: index
+2026-04-25 17:33:33 - Initializing Spring TestDispatcherServlet ''
+2026-04-25 17:33:33 - Initializing Servlet ''
+2026-04-25 17:33:33 - Completed initialization in 1 ms
+2026-04-25 17:33:33 - Started GroupControllerTest in 2.229 seconds (process running for 2.948)
+2026-04-25 17:33:33 - Created HttpSession as SecurityContext is non-default
+2026-04-25 17:33:33 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN]]] to HttpSession [org.springframework.mock.web.MockHttpSession@16b7e04a]
+2026-04-25 17:33:33 - Securing GET /groups/delete/1
+2026-04-25 17:33:33 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:33:33 - Secured GET /groups/delete/1
+2026-04-25 17:33:33 - Created HttpSession as SecurityContext is non-default
+2026-04-25 17:33:33 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN]]] to HttpSession [org.springframework.mock.web.MockHttpSession@1dfcf85a]
+2026-04-25 17:33:33 - Securing POST /groups/update/1
+2026-04-25 17:33:33 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:33:33 - Secured POST /groups/update/1
+2026-04-25 17:33:33 - Created HttpSession as SecurityContext is non-default
+2026-04-25 17:33:33 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN]]] to HttpSession [org.springframework.mock.web.MockHttpSession@2fea9a7b]
+2026-04-25 17:33:33 - Securing GET /groups/view/1
+2026-04-25 17:33:33 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:33:33 - Secured GET /groups/view/1
+2026-04-25 17:33:33 - Created HttpSession as SecurityContext is non-default
+2026-04-25 17:33:33 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]] to HttpSession [org.springframework.mock.web.MockHttpSession@320fc4b0]
+2026-04-25 17:33:33 - Securing GET /groups
+2026-04-25 17:33:33 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]
+2026-04-25 17:33:33 - Secured GET /groups
+2026-04-25 17:33:33 - Created HttpSession as SecurityContext is non-default
+2026-04-25 17:33:33 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]] to HttpSession [org.springframework.mock.web.MockHttpSession@675230cd]
+2026-04-25 17:33:33 - Securing GET /groups
+2026-04-25 17:33:33 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]
+2026-04-25 17:33:33 - Secured GET /groups
+2026-04-25 17:33:33 - Created HttpSession as SecurityContext is non-default
+2026-04-25 17:33:33 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN]]] to HttpSession [org.springframework.mock.web.MockHttpSession@282c5075]
+2026-04-25 17:33:33 - Securing POST /groups/save
+2026-04-25 17:33:33 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:33:33 - Secured POST /groups/save
+2026-04-25 17:33:33 - Created HttpSession as SecurityContext is non-default
+2026-04-25 17:33:33 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN]]] to HttpSession [org.springframework.mock.web.MockHttpSession@8d7718e]
+2026-04-25 17:33:33 - Securing GET /groups/new
+2026-04-25 17:33:33 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:33:33 - Secured GET /groups/new
+2026-04-25 17:33:33 - Created HttpSession as SecurityContext is non-default
+2026-04-25 17:33:33 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN]]] to HttpSession [org.springframework.mock.web.MockHttpSession@1885dc2b]
+2026-04-25 17:33:33 - Securing GET /groups/edit/1
+2026-04-25 17:33:33 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:33:33 - Secured GET /groups/edit/1
+2026-04-25 17:33:34 - Could not detect default configuration classes for test class [com.example.studentgroup.IntegrationTest]: IntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-04-25 17:33:34 - Found @SpringBootConfiguration com.example.studentgroup.StudentGroupApplication for test class com.example.studentgroup.IntegrationTest
+2026-04-25 17:33:34 - Starting IntegrationTest using Java 21.0.2 with PID 4040 (started by Dodik in E:\idea_projects\student-group-app)
+2026-04-25 17:33:34 - Running with Spring Boot v3.1.5, Spring v6.0.13
+2026-04-25 17:33:34 - The following 1 profile is active: "test"
+2026-04-25 17:33:34 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-25 17:33:34 - Finished Spring Data repository scanning in 31 ms. Found 4 JPA repository interfaces.
+2026-04-25 17:33:34 - Tomcat initialized with port(s): 0 (http)
+2026-04-25 17:33:34 - Starting service [Tomcat]
+2026-04-25 17:33:34 - Starting Servlet engine: [Apache Tomcat/10.1.15]
+2026-04-25 17:33:34 - Initializing Spring embedded WebApplicationContext
+2026-04-25 17:33:34 - Root WebApplicationContext: initialization completed in 629 ms
+2026-04-25 17:33:34 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-25 17:33:34 - HHH000412: Hibernate ORM core version 6.2.13.Final
+2026-04-25 17:33:34 - HHH000406: Using bytecode reflection optimizer
+2026-04-25 17:33:34 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-25 17:33:34 - HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-25 17:33:34 - HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2026-04-25 17:33:35 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-25 17:33:35 - HikariPool-1 - Starting...
+2026-04-25 17:33:35 - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2e6dc94c
+2026-04-25 17:33:35 - HikariPool-1 - Start completed.
+2026-04-25 17:33:35 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-25 17:33:35 - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-25 17:33:36 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-25 17:33:36 - Adding welcome page template: index
+2026-04-25 17:33:36 - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@61736817, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@194ef183, org.springframework.security.web.context.SecurityContextHolderFilter@6f535d77, org.springframework.security.web.header.HeaderWriterFilter@62ee252b, org.springframework.security.web.csrf.CsrfFilter@58f5db3b, org.springframework.security.web.authentication.logout.LogoutFilter@1a60b0c4, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@7e8a0192, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@19097fa5, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@7cf9557a, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@71f01211, org.springframework.security.web.access.ExceptionTranslationFilter@7c732cc2, org.springframework.security.web.access.intercept.AuthorizationFilter@7ea2ce9d]
+2026-04-25 17:33:36 - Tomcat started on port(s): 57005 (http) with context path ''
+2026-04-25 17:33:36 - Started IntegrationTest in 2.522 seconds (process running for 6.023)
+2026-04-25 17:33:36 - 
+    /* <criteria> */ select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - HHH100503: On release of batch it still contained JDBC statements
+2026-04-25 17:33:36 - HHH100501: Exception executing batch [java.sql.BatchUpdateException: Cannot delete or update a parent row: a foreign key constraint fails (`student_group_db`.`groups_table`, CONSTRAINT `groups_table_ibfk_1` FOREIGN KEY (`id_speciality`) REFERENCES `specialities` (`id`) ON DELETE RESTRICT)], SQL: /* delete for com.example.studentgroup.model.Speciality */delete from specialities where id=?
+2026-04-25 17:33:36 - SQL Error: 1451, SQLState: 23000
+2026-04-25 17:33:36 - Cannot delete or update a parent row: a foreign key constraint fails (`student_group_db`.`groups_table`, CONSTRAINT `groups_table_ibfk_1` FOREIGN KEY (`id_speciality`) REFERENCES `specialities` (`id`) ON DELETE RESTRICT)
+2026-04-25 17:33:36 - 
+    /* <criteria> */ select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - HHH100503: On release of batch it still contained JDBC statements
+2026-04-25 17:33:36 - HHH100501: Exception executing batch [java.sql.BatchUpdateException: Cannot delete or update a parent row: a foreign key constraint fails (`student_group_db`.`groups_table`, CONSTRAINT `groups_table_ibfk_1` FOREIGN KEY (`id_speciality`) REFERENCES `specialities` (`id`) ON DELETE RESTRICT)], SQL: /* delete for com.example.studentgroup.model.Speciality */delete from specialities where id=?
+2026-04-25 17:33:36 - SQL Error: 1451, SQLState: 23000
+2026-04-25 17:33:36 - Cannot delete or update a parent row: a foreign key constraint fails (`student_group_db`.`groups_table`, CONSTRAINT `groups_table_ibfk_1` FOREIGN KEY (`id_speciality`) REFERENCES `specialities` (`id`) ON DELETE RESTRICT)
+2026-04-25 17:33:36 - 
+    /* <criteria> */ select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - HHH100503: On release of batch it still contained JDBC statements
+2026-04-25 17:33:36 - HHH100501: Exception executing batch [java.sql.BatchUpdateException: Cannot delete or update a parent row: a foreign key constraint fails (`student_group_db`.`groups_table`, CONSTRAINT `groups_table_ibfk_1` FOREIGN KEY (`id_speciality`) REFERENCES `specialities` (`id`) ON DELETE RESTRICT)], SQL: /* delete for com.example.studentgroup.model.Speciality */delete from specialities where id=?
+2026-04-25 17:33:36 - SQL Error: 1451, SQLState: 23000
+2026-04-25 17:33:36 - Cannot delete or update a parent row: a foreign key constraint fails (`student_group_db`.`groups_table`, CONSTRAINT `groups_table_ibfk_1` FOREIGN KEY (`id_speciality`) REFERENCES `specialities` (`id`) ON DELETE RESTRICT)
+2026-04-25 17:33:36 - 
+    /* <criteria> */ select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - HHH100503: On release of batch it still contained JDBC statements
+2026-04-25 17:33:36 - HHH100501: Exception executing batch [java.sql.BatchUpdateException: Cannot delete or update a parent row: a foreign key constraint fails (`student_group_db`.`groups_table`, CONSTRAINT `groups_table_ibfk_1` FOREIGN KEY (`id_speciality`) REFERENCES `specialities` (`id`) ON DELETE RESTRICT)], SQL: /* delete for com.example.studentgroup.model.Speciality */delete from specialities where id=?
+2026-04-25 17:33:36 - SQL Error: 1451, SQLState: 23000
+2026-04-25 17:33:36 - Cannot delete or update a parent row: a foreign key constraint fails (`student_group_db`.`groups_table`, CONSTRAINT `groups_table_ibfk_1` FOREIGN KEY (`id_speciality`) REFERENCES `specialities` (`id`) ON DELETE RESTRICT)
+2026-04-25 17:33:36 - 
+    /* <criteria> */ select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - HHH100503: On release of batch it still contained JDBC statements
+2026-04-25 17:33:36 - HHH100501: Exception executing batch [java.sql.BatchUpdateException: Cannot delete or update a parent row: a foreign key constraint fails (`student_group_db`.`groups_table`, CONSTRAINT `groups_table_ibfk_1` FOREIGN KEY (`id_speciality`) REFERENCES `specialities` (`id`) ON DELETE RESTRICT)], SQL: /* delete for com.example.studentgroup.model.Speciality */delete from specialities where id=?
+2026-04-25 17:33:36 - SQL Error: 1451, SQLState: 23000
+2026-04-25 17:33:36 - Cannot delete or update a parent row: a foreign key constraint fails (`student_group_db`.`groups_table`, CONSTRAINT `groups_table_ibfk_1` FOREIGN KEY (`id_speciality`) REFERENCES `specialities` (`id`) ON DELETE RESTRICT)
+2026-04-25 17:33:36 - 
+    /* <criteria> */ select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:33:36 - HHH100503: On release of batch it still contained JDBC statements
+2026-04-25 17:33:36 - HHH100501: Exception executing batch [java.sql.BatchUpdateException: Cannot delete or update a parent row: a foreign key constraint fails (`student_group_db`.`groups_table`, CONSTRAINT `groups_table_ibfk_1` FOREIGN KEY (`id_speciality`) REFERENCES `specialities` (`id`) ON DELETE RESTRICT)], SQL: /* delete for com.example.studentgroup.model.Speciality */delete from specialities where id=?
+2026-04-25 17:33:36 - SQL Error: 1451, SQLState: 23000
+2026-04-25 17:33:36 - Cannot delete or update a parent row: a foreign key constraint fails (`student_group_db`.`groups_table`, CONSTRAINT `groups_table_ibfk_1` FOREIGN KEY (`id_speciality`) REFERENCES `specialities` (`id`) ON DELETE RESTRICT)
+2026-04-25 17:33:37 - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-25 17:33:37 - HikariPool-1 - Shutdown initiated...
+2026-04-25 17:33:37 - HikariPool-1 - Shutdown completed.
+2026-04-25 17:33:57 - Starting GroupControllerTest using Java 21.0.2 with PID 9144 (started by Dodik in E:\idea_projects\student-group-app)
+2026-04-25 17:33:57 - Running with Spring Boot v3.1.5, Spring v6.0.13
+2026-04-25 17:33:57 - No active profile set, falling back to 1 default profile: "default"
+2026-04-25 17:33:58 - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@27358a19, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@8077c97, org.springframework.security.web.context.SecurityContextHolderFilter@5170bc02, org.springframework.security.web.header.HeaderWriterFilter@5d601832, org.springframework.security.web.csrf.CsrfFilter@4fc6e776, org.springframework.security.web.authentication.logout.LogoutFilter@d9f5fce, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@25214797, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@3bd08435, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6a96d639, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@22865072, org.springframework.security.web.access.ExceptionTranslationFilter@74a58a06, org.springframework.security.web.access.intercept.AuthorizationFilter@65844c96]
+2026-04-25 17:33:58 - Adding welcome page template: index
+2026-04-25 17:33:59 - Initializing Spring TestDispatcherServlet ''
+2026-04-25 17:33:59 - Initializing Servlet ''
+2026-04-25 17:33:59 - Completed initialization in 1 ms
+2026-04-25 17:33:59 - Started GroupControllerTest in 2.205 seconds (process running for 2.902)
+2026-04-25 17:33:59 - Created HttpSession as SecurityContext is non-default
+2026-04-25 17:33:59 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN]]] to HttpSession [org.springframework.mock.web.MockHttpSession@6b030101]
+2026-04-25 17:33:59 - Securing GET /groups/delete/1
+2026-04-25 17:33:59 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:33:59 - Secured GET /groups/delete/1
+2026-04-25 17:33:59 - Created HttpSession as SecurityContext is non-default
+2026-04-25 17:33:59 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN]]] to HttpSession [org.springframework.mock.web.MockHttpSession@46994f26]
+2026-04-25 17:33:59 - Securing POST /groups/update/1
+2026-04-25 17:33:59 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:33:59 - Secured POST /groups/update/1
+2026-04-25 17:33:59 - Created HttpSession as SecurityContext is non-default
+2026-04-25 17:33:59 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN]]] to HttpSession [org.springframework.mock.web.MockHttpSession@686e7513]
+2026-04-25 17:33:59 - Securing GET /groups/view/1
+2026-04-25 17:33:59 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:33:59 - Secured GET /groups/view/1
+2026-04-25 17:33:59 - Created HttpSession as SecurityContext is non-default
+2026-04-25 17:33:59 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]] to HttpSession [org.springframework.mock.web.MockHttpSession@5cd6719d]
+2026-04-25 17:33:59 - Securing GET /groups
+2026-04-25 17:33:59 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]
+2026-04-25 17:33:59 - Secured GET /groups
+2026-04-25 17:33:59 - Created HttpSession as SecurityContext is non-default
+2026-04-25 17:33:59 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]] to HttpSession [org.springframework.mock.web.MockHttpSession@52bb3dcd]
+2026-04-25 17:33:59 - Securing GET /groups
+2026-04-25 17:33:59 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]
+2026-04-25 17:33:59 - Secured GET /groups
+2026-04-25 17:33:59 - Created HttpSession as SecurityContext is non-default
+2026-04-25 17:33:59 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN]]] to HttpSession [org.springframework.mock.web.MockHttpSession@9de1b85]
+2026-04-25 17:33:59 - Securing POST /groups/save
+2026-04-25 17:33:59 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:33:59 - Secured POST /groups/save
+2026-04-25 17:33:59 - Created HttpSession as SecurityContext is non-default
+2026-04-25 17:33:59 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN]]] to HttpSession [org.springframework.mock.web.MockHttpSession@7c871ce4]
+2026-04-25 17:33:59 - Securing GET /groups/new
+2026-04-25 17:33:59 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:33:59 - Secured GET /groups/new
+2026-04-25 17:33:59 - Created HttpSession as SecurityContext is non-default
+2026-04-25 17:33:59 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN]]] to HttpSession [org.springframework.mock.web.MockHttpSession@27bbe773]
+2026-04-25 17:33:59 - Securing GET /groups/edit/1
+2026-04-25 17:33:59 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:33:59 - Secured GET /groups/edit/1
+2026-04-25 17:33:59 - Could not detect default configuration classes for test class [com.example.studentgroup.IntegrationTest]: IntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-04-25 17:33:59 - Found @SpringBootConfiguration com.example.studentgroup.StudentGroupApplication for test class com.example.studentgroup.IntegrationTest
+2026-04-25 17:33:59 - Starting IntegrationTest using Java 21.0.2 with PID 9144 (started by Dodik in E:\idea_projects\student-group-app)
+2026-04-25 17:33:59 - Running with Spring Boot v3.1.5, Spring v6.0.13
+2026-04-25 17:33:59 - The following 1 profile is active: "test"
+2026-04-25 17:33:59 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-25 17:33:59 - Finished Spring Data repository scanning in 30 ms. Found 4 JPA repository interfaces.
+2026-04-25 17:34:00 - Tomcat initialized with port(s): 0 (http)
+2026-04-25 17:34:00 - Starting service [Tomcat]
+2026-04-25 17:34:00 - Starting Servlet engine: [Apache Tomcat/10.1.15]
+2026-04-25 17:34:00 - Initializing Spring embedded WebApplicationContext
+2026-04-25 17:34:00 - Root WebApplicationContext: initialization completed in 640 ms
+2026-04-25 17:34:00 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-25 17:34:00 - HHH000412: Hibernate ORM core version 6.2.13.Final
+2026-04-25 17:34:00 - HHH000406: Using bytecode reflection optimizer
+2026-04-25 17:34:00 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-25 17:34:00 - HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-25 17:34:00 - HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2026-04-25 17:34:01 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-25 17:34:01 - HikariPool-1 - Starting...
+2026-04-25 17:34:01 - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1bef1304
+2026-04-25 17:34:01 - HikariPool-1 - Start completed.
+2026-04-25 17:34:01 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-25 17:34:01 - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-25 17:34:02 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-25 17:34:02 - Adding welcome page template: index
+2026-04-25 17:34:02 - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@7ea2ce9d, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@7e8a0192, org.springframework.security.web.context.SecurityContextHolderFilter@7c732cc2, org.springframework.security.web.header.HeaderWriterFilter@58f5db3b, org.springframework.security.web.csrf.CsrfFilter@7a2c95e2, org.springframework.security.web.authentication.logout.LogoutFilter@7cf9557a, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@48c6107a, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@62ee252b, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6f535d77, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@61736817, org.springframework.security.web.access.ExceptionTranslationFilter@3ad6ecc5, org.springframework.security.web.access.intercept.AuthorizationFilter@1a60b0c4]
+2026-04-25 17:34:02 - Tomcat started on port(s): 57026 (http) with context path ''
+2026-04-25 17:34:02 - Started IntegrationTest in 2.711 seconds (process running for 6.201)
+2026-04-25 17:34:02 - 
+    /* <criteria> */ select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - HHH100503: On release of batch it still contained JDBC statements
+2026-04-25 17:34:02 - HHH100501: Exception executing batch [java.sql.BatchUpdateException: Cannot delete or update a parent row: a foreign key constraint fails (`student_group_db`.`groups_table`, CONSTRAINT `groups_table_ibfk_1` FOREIGN KEY (`id_speciality`) REFERENCES `specialities` (`id`) ON DELETE RESTRICT)], SQL: /* delete for com.example.studentgroup.model.Speciality */delete from specialities where id=?
+2026-04-25 17:34:02 - SQL Error: 1451, SQLState: 23000
+2026-04-25 17:34:02 - Cannot delete or update a parent row: a foreign key constraint fails (`student_group_db`.`groups_table`, CONSTRAINT `groups_table_ibfk_1` FOREIGN KEY (`id_speciality`) REFERENCES `specialities` (`id`) ON DELETE RESTRICT)
+2026-04-25 17:34:02 - 
+    /* <criteria> */ select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - HHH100503: On release of batch it still contained JDBC statements
+2026-04-25 17:34:02 - HHH100501: Exception executing batch [java.sql.BatchUpdateException: Cannot delete or update a parent row: a foreign key constraint fails (`student_group_db`.`groups_table`, CONSTRAINT `groups_table_ibfk_1` FOREIGN KEY (`id_speciality`) REFERENCES `specialities` (`id`) ON DELETE RESTRICT)], SQL: /* delete for com.example.studentgroup.model.Speciality */delete from specialities where id=?
+2026-04-25 17:34:02 - SQL Error: 1451, SQLState: 23000
+2026-04-25 17:34:02 - Cannot delete or update a parent row: a foreign key constraint fails (`student_group_db`.`groups_table`, CONSTRAINT `groups_table_ibfk_1` FOREIGN KEY (`id_speciality`) REFERENCES `specialities` (`id`) ON DELETE RESTRICT)
+2026-04-25 17:34:02 - 
+    /* <criteria> */ select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - HHH100503: On release of batch it still contained JDBC statements
+2026-04-25 17:34:02 - HHH100501: Exception executing batch [java.sql.BatchUpdateException: Cannot delete or update a parent row: a foreign key constraint fails (`student_group_db`.`groups_table`, CONSTRAINT `groups_table_ibfk_1` FOREIGN KEY (`id_speciality`) REFERENCES `specialities` (`id`) ON DELETE RESTRICT)], SQL: /* delete for com.example.studentgroup.model.Speciality */delete from specialities where id=?
+2026-04-25 17:34:02 - SQL Error: 1451, SQLState: 23000
+2026-04-25 17:34:02 - Cannot delete or update a parent row: a foreign key constraint fails (`student_group_db`.`groups_table`, CONSTRAINT `groups_table_ibfk_1` FOREIGN KEY (`id_speciality`) REFERENCES `specialities` (`id`) ON DELETE RESTRICT)
+2026-04-25 17:34:02 - 
+    /* <criteria> */ select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - HHH100503: On release of batch it still contained JDBC statements
+2026-04-25 17:34:02 - HHH100501: Exception executing batch [java.sql.BatchUpdateException: Cannot delete or update a parent row: a foreign key constraint fails (`student_group_db`.`groups_table`, CONSTRAINT `groups_table_ibfk_1` FOREIGN KEY (`id_speciality`) REFERENCES `specialities` (`id`) ON DELETE RESTRICT)], SQL: /* delete for com.example.studentgroup.model.Speciality */delete from specialities where id=?
+2026-04-25 17:34:02 - SQL Error: 1451, SQLState: 23000
+2026-04-25 17:34:02 - Cannot delete or update a parent row: a foreign key constraint fails (`student_group_db`.`groups_table`, CONSTRAINT `groups_table_ibfk_1` FOREIGN KEY (`id_speciality`) REFERENCES `specialities` (`id`) ON DELETE RESTRICT)
+2026-04-25 17:34:02 - 
+    /* <criteria> */ select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - HHH100503: On release of batch it still contained JDBC statements
+2026-04-25 17:34:02 - HHH100501: Exception executing batch [java.sql.BatchUpdateException: Cannot delete or update a parent row: a foreign key constraint fails (`student_group_db`.`groups_table`, CONSTRAINT `groups_table_ibfk_1` FOREIGN KEY (`id_speciality`) REFERENCES `specialities` (`id`) ON DELETE RESTRICT)], SQL: /* delete for com.example.studentgroup.model.Speciality */delete from specialities where id=?
+2026-04-25 17:34:02 - SQL Error: 1451, SQLState: 23000
+2026-04-25 17:34:02 - Cannot delete or update a parent row: a foreign key constraint fails (`student_group_db`.`groups_table`, CONSTRAINT `groups_table_ibfk_1` FOREIGN KEY (`id_speciality`) REFERENCES `specialities` (`id`) ON DELETE RESTRICT)
+2026-04-25 17:34:02 - 
+    /* <criteria> */ select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:34:02 - HHH100503: On release of batch it still contained JDBC statements
+2026-04-25 17:34:02 - HHH100501: Exception executing batch [java.sql.BatchUpdateException: Cannot delete or update a parent row: a foreign key constraint fails (`student_group_db`.`groups_table`, CONSTRAINT `groups_table_ibfk_1` FOREIGN KEY (`id_speciality`) REFERENCES `specialities` (`id`) ON DELETE RESTRICT)], SQL: /* delete for com.example.studentgroup.model.Speciality */delete from specialities where id=?
+2026-04-25 17:34:02 - SQL Error: 1451, SQLState: 23000
+2026-04-25 17:34:02 - Cannot delete or update a parent row: a foreign key constraint fails (`student_group_db`.`groups_table`, CONSTRAINT `groups_table_ibfk_1` FOREIGN KEY (`id_speciality`) REFERENCES `specialities` (`id`) ON DELETE RESTRICT)
+2026-04-25 17:34:03 - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-25 17:34:03 - HikariPool-1 - Shutdown initiated...
+2026-04-25 17:34:03 - HikariPool-1 - Shutdown completed.
+2026-04-25 17:34:09 - Starting StudentGroupApplication using Java 21.0.2 with PID 12200 (E:\idea_projects\student-group-app\target\classes started by Dodik in E:\idea_projects\student-group-app)
+2026-04-25 17:34:09 - Running with Spring Boot v3.1.5, Spring v6.0.13
+2026-04-25 17:34:09 - No active profile set, falling back to 1 default profile: "default"
+2026-04-25 17:34:09 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-25 17:34:09 - Finished Spring Data repository scanning in 35 ms. Found 4 JPA repository interfaces.
+2026-04-25 17:34:09 - Tomcat initialized with port(s): 8081 (http)
+2026-04-25 17:34:09 - Starting service [Tomcat]
+2026-04-25 17:34:09 - Starting Servlet engine: [Apache Tomcat/10.1.15]
+2026-04-25 17:34:10 - Initializing Spring embedded WebApplicationContext
+2026-04-25 17:34:10 - Root WebApplicationContext: initialization completed in 866 ms
+2026-04-25 17:34:10 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-25 17:34:10 - HHH000412: Hibernate ORM core version 6.2.13.Final
+2026-04-25 17:34:10 - HHH000406: Using bytecode reflection optimizer
+2026-04-25 17:34:10 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-25 17:34:10 - HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-25 17:34:10 - HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2026-04-25 17:34:10 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-25 17:34:10 - HikariPool-1 - Starting...
+2026-04-25 17:34:11 - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@77226121
+2026-04-25 17:34:11 - HikariPool-1 - Start completed.
+2026-04-25 17:34:11 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-25 17:34:11 - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-25 17:34:11 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-25 17:34:11 - Adding welcome page template: index
+2026-04-25 17:34:12 - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@5c2f5dc, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@5166fe7a, org.springframework.security.web.context.SecurityContextHolderFilter@33da0fad, org.springframework.security.web.header.HeaderWriterFilter@39cf7f3c, org.springframework.security.web.csrf.CsrfFilter@543b855, org.springframework.security.web.authentication.logout.LogoutFilter@7a8dbbf1, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@5687e92d, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@1cd4082a, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@1b079e81, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@7a925ac4, org.springframework.security.web.access.ExceptionTranslationFilter@3c5d183, org.springframework.security.web.access.intercept.AuthorizationFilter@5702e6f3]
+2026-04-25 17:34:12 - Tomcat started on port(s): 8081 (http) with context path ''
+2026-04-25 17:34:12 - Started StudentGroupApplication in 3.343 seconds (process running for 3.582)
+2026-04-25 17:34:58 - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-25 17:34:58 - Initializing Servlet 'dispatcherServlet'
+2026-04-25 17:34:58 - Completed initialization in 1 ms
+2026-04-25 17:34:58 - Securing GET /
+2026-04-25 17:34:58 - Set SecurityContextHolder to anonymous SecurityContext
+2026-04-25 17:34:58 - Saved request http://localhost:8081/?continue to session
+2026-04-25 17:34:58 - Redirecting to http://localhost:8081/login
+2026-04-25 17:34:58 - Securing GET /login
+2026-04-25 17:34:58 - Secured GET /login
+2026-04-25 17:34:58 - Set SecurityContextHolder to anonymous SecurityContext
+2026-04-25 17:34:59 - Securing GET /favicon.ico
+2026-04-25 17:34:59 - Set SecurityContextHolder to anonymous SecurityContext
+2026-04-25 17:34:59 - Redirecting to http://localhost:8081/login
+2026-04-25 17:34:59 - Securing GET /login
+2026-04-25 17:34:59 - Secured GET /login
+2026-04-25 17:34:59 - Set SecurityContextHolder to anonymous SecurityContext
+2026-04-25 17:35:08 - Securing POST /login
+2026-04-25 17:35:08 - Authenticated user
+2026-04-25 17:35:08 - Changed session id from 824E60DDB1B809D07C5FF82AA5195976
+2026-04-25 17:35:08 - Replaced CSRF Token
+2026-04-25 17:35:08 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=824E60DDB1B809D07C5FF82AA5195976], Granted Authorities=[ROLE_ADMIN]]] to HttpSession [org.apache.catalina.session.StandardSessionFacade@6016c6d4]
+2026-04-25 17:35:08 - Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=824E60DDB1B809D07C5FF82AA5195976], Granted Authorities=[ROLE_ADMIN]]
+2026-04-25 17:35:08 - Redirecting to /
+2026-04-25 17:35:08 - Securing GET /
+2026-04-25 17:35:08 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=824E60DDB1B809D07C5FF82AA5195976], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:35:08 - Secured GET /
+2026-04-25 17:35:08 - Securing GET /favicon.ico
+2026-04-25 17:35:08 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=824E60DDB1B809D07C5FF82AA5195976], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:35:08 - Secured GET /favicon.ico
+2026-04-25 17:35:08 - Securing GET /error
+2026-04-25 17:35:08 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=824E60DDB1B809D07C5FF82AA5195976], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:35:08 - Secured GET /error
+2026-04-25 17:35:09 - Securing GET /specialities
+2026-04-25 17:35:09 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=824E60DDB1B809D07C5FF82AA5195976], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:35:09 - Secured GET /specialities
+2026-04-25 17:35:09 - Authorizing method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.SpecialityService.findAll(); target is of class [com.example.studentgroup.service.SpecialityService]
+2026-04-25 17:35:09 - Authorized method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.SpecialityService.findAll(); target is of class [com.example.studentgroup.service.SpecialityService]
+2026-04-25 17:35:09 - 
+    /* <criteria> */ select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0
+2026-04-25 17:35:12 - Securing GET /
+2026-04-25 17:35:12 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=824E60DDB1B809D07C5FF82AA5195976], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:35:12 - Secured GET /
+2026-04-25 17:35:13 - Securing GET /groups
+2026-04-25 17:35:13 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=824E60DDB1B809D07C5FF82AA5195976], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:35:13 - Secured GET /groups
+2026-04-25 17:35:13 - Authorizing method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.GroupService.findAll(); target is of class [com.example.studentgroup.service.GroupService]
+2026-04-25 17:35:13 - Authorized method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.GroupService.findAll(); target is of class [com.example.studentgroup.service.GroupService]
+2026-04-25 17:35:13 - 
+    /* <criteria> */ select
+        g1_0.id,
+        g1_0.count_student,
+        g1_0.count_subgroup,
+        g1_0.course,
+        g1_0.faculty,
+        g1_0.id_form_education,
+        g1_0.name,
+        g1_0.id_qualification,
+        g1_0.id_speciality 
+    from
+        groups_table g1_0
+2026-04-25 17:35:13 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:35:13 - 
+    select
+        q1_0.id,
+        q1_0.name_qualification 
+    from
+        qualifications q1_0 
+    where
+        q1_0.id=?
+2026-04-25 17:35:13 - 
+    select
+        f1_0.id,
+        f1_0.name_form 
+    from
+        form_educations f1_0 
+    where
+        f1_0.id=?
+2026-04-25 17:35:13 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:35:13 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:35:13 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:35:13 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:35:13 - 
+    select
+        f1_0.id,
+        f1_0.name_form 
+    from
+        form_educations f1_0 
+    where
+        f1_0.id=?
+2026-04-25 17:35:13 - 
+    select
+        q1_0.id,
+        q1_0.name_qualification 
+    from
+        qualifications q1_0 
+    where
+        q1_0.id=?
+2026-04-25 17:36:05 - Securing GET /
+2026-04-25 17:36:05 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=824E60DDB1B809D07C5FF82AA5195976], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:36:05 - Secured GET /
+2026-04-25 17:36:06 - Securing GET /qualifications
+2026-04-25 17:36:06 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=824E60DDB1B809D07C5FF82AA5195976], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:36:06 - Secured GET /qualifications
+2026-04-25 17:36:06 - Authorizing method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.QualificationService.findAll(); target is of class [com.example.studentgroup.service.QualificationService]
+2026-04-25 17:36:06 - Authorized method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.QualificationService.findAll(); target is of class [com.example.studentgroup.service.QualificationService]
+2026-04-25 17:36:06 - 
+    /* <criteria> */ select
+        q1_0.id,
+        q1_0.name_qualification 
+    from
+        qualifications q1_0
+2026-04-25 17:36:09 - Securing GET /
+2026-04-25 17:36:09 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=824E60DDB1B809D07C5FF82AA5195976], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:36:09 - Secured GET /
+2026-04-25 17:36:10 - Securing GET /formeducations
+2026-04-25 17:36:10 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=824E60DDB1B809D07C5FF82AA5195976], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:36:10 - Secured GET /formeducations
+2026-04-25 17:36:10 - Authorizing method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.FormEducationService.findAll(); target is of class [com.example.studentgroup.service.FormEducationService]
+2026-04-25 17:36:10 - Authorized method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.FormEducationService.findAll(); target is of class [com.example.studentgroup.service.FormEducationService]
+2026-04-25 17:36:10 - 
+    /* <criteria> */ select
+        f1_0.id,
+        f1_0.name_form 
+    from
+        form_educations f1_0
+2026-04-25 17:36:12 - Securing GET /
+2026-04-25 17:36:12 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=824E60DDB1B809D07C5FF82AA5195976], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:36:12 - Secured GET /
+2026-04-25 17:36:13 - Securing GET /specialities
+2026-04-25 17:36:13 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=824E60DDB1B809D07C5FF82AA5195976], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:36:13 - Secured GET /specialities
+2026-04-25 17:36:13 - Authorizing method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.SpecialityService.findAll(); target is of class [com.example.studentgroup.service.SpecialityService]
+2026-04-25 17:36:13 - Authorized method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.SpecialityService.findAll(); target is of class [com.example.studentgroup.service.SpecialityService]
+2026-04-25 17:36:13 - 
+    /* <criteria> */ select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0
+2026-04-25 17:36:16 - Securing GET /specialities/delete/9
+2026-04-25 17:36:16 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=824E60DDB1B809D07C5FF82AA5195976], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:36:16 - Secured GET /specialities/delete/9
+2026-04-25 17:36:16 - Authorizing method invocation ReflectiveMethodInvocation: public void com.example.studentgroup.service.SpecialityService.delete(java.lang.Long); target is of class [com.example.studentgroup.service.SpecialityService]
+2026-04-25 17:36:16 - Authorized method invocation ReflectiveMethodInvocation: public void com.example.studentgroup.service.SpecialityService.delete(java.lang.Long); target is of class [com.example.studentgroup.service.SpecialityService]
+2026-04-25 17:36:16 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:36:16 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:36:16 - Securing GET /specialities
+2026-04-25 17:36:16 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=824E60DDB1B809D07C5FF82AA5195976], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:36:16 - Secured GET /specialities
+2026-04-25 17:36:16 - Authorizing method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.SpecialityService.findAll(); target is of class [com.example.studentgroup.service.SpecialityService]
+2026-04-25 17:36:16 - Authorized method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.SpecialityService.findAll(); target is of class [com.example.studentgroup.service.SpecialityService]
+2026-04-25 17:36:16 - 
+    /* <criteria> */ select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0
+2026-04-25 17:36:18 - Securing GET /specialities/delete/10
+2026-04-25 17:36:18 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=824E60DDB1B809D07C5FF82AA5195976], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:36:18 - Secured GET /specialities/delete/10
+2026-04-25 17:36:18 - Authorizing method invocation ReflectiveMethodInvocation: public void com.example.studentgroup.service.SpecialityService.delete(java.lang.Long); target is of class [com.example.studentgroup.service.SpecialityService]
+2026-04-25 17:36:18 - Authorized method invocation ReflectiveMethodInvocation: public void com.example.studentgroup.service.SpecialityService.delete(java.lang.Long); target is of class [com.example.studentgroup.service.SpecialityService]
+2026-04-25 17:36:18 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:36:18 - 
+    /* delete for com.example.studentgroup.model.Speciality */delete 
+    from
+        specialities 
+    where
+        id=?
+2026-04-25 17:36:18 - Securing GET /specialities
+2026-04-25 17:36:18 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=824E60DDB1B809D07C5FF82AA5195976], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:36:18 - Secured GET /specialities
+2026-04-25 17:36:18 - Authorizing method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.SpecialityService.findAll(); target is of class [com.example.studentgroup.service.SpecialityService]
+2026-04-25 17:36:18 - Authorized method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.SpecialityService.findAll(); target is of class [com.example.studentgroup.service.SpecialityService]
+2026-04-25 17:36:18 - 
+    /* <criteria> */ select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0
+2026-04-25 17:36:19 - Securing GET /
+2026-04-25 17:36:19 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=824E60DDB1B809D07C5FF82AA5195976], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:36:19 - Secured GET /
+2026-04-25 17:36:20 - Securing GET /groups
+2026-04-25 17:36:20 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=824E60DDB1B809D07C5FF82AA5195976], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:36:20 - Secured GET /groups
+2026-04-25 17:36:20 - Authorizing method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.GroupService.findAll(); target is of class [com.example.studentgroup.service.GroupService]
+2026-04-25 17:36:20 - Authorized method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.GroupService.findAll(); target is of class [com.example.studentgroup.service.GroupService]
+2026-04-25 17:36:20 - 
+    /* <criteria> */ select
+        g1_0.id,
+        g1_0.count_student,
+        g1_0.count_subgroup,
+        g1_0.course,
+        g1_0.faculty,
+        g1_0.id_form_education,
+        g1_0.name,
+        g1_0.id_qualification,
+        g1_0.id_speciality 
+    from
+        groups_table g1_0
+2026-04-25 17:36:20 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:36:20 - 
+    select
+        q1_0.id,
+        q1_0.name_qualification 
+    from
+        qualifications q1_0 
+    where
+        q1_0.id=?
+2026-04-25 17:36:20 - 
+    select
+        f1_0.id,
+        f1_0.name_form 
+    from
+        form_educations f1_0 
+    where
+        f1_0.id=?
+2026-04-25 17:36:20 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:36:20 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:36:20 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:36:20 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:36:20 - 
+    select
+        f1_0.id,
+        f1_0.name_form 
+    from
+        form_educations f1_0 
+    where
+        f1_0.id=?
+2026-04-25 17:36:20 - 
+    select
+        q1_0.id,
+        q1_0.name_qualification 
+    from
+        qualifications q1_0 
+    where
+        q1_0.id=?
+2026-04-25 17:36:25 - Securing GET /groups/view/3
+2026-04-25 17:36:25 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=824E60DDB1B809D07C5FF82AA5195976], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:36:25 - Secured GET /groups/view/3
+2026-04-25 17:36:25 - Authorizing method invocation ReflectiveMethodInvocation: public com.example.studentgroup.model.Group com.example.studentgroup.service.GroupService.findById(java.lang.Long); target is of class [com.example.studentgroup.service.GroupService]
+2026-04-25 17:36:25 - Authorized method invocation ReflectiveMethodInvocation: public com.example.studentgroup.model.Group com.example.studentgroup.service.GroupService.findById(java.lang.Long); target is of class [com.example.studentgroup.service.GroupService]
+2026-04-25 17:36:25 - 
+    select
+        g1_0.id,
+        g1_0.count_student,
+        g1_0.count_subgroup,
+        g1_0.course,
+        g1_0.faculty,
+        g1_0.id_form_education,
+        g1_0.name,
+        g1_0.id_qualification,
+        g1_0.id_speciality 
+    from
+        groups_table g1_0 
+    where
+        g1_0.id=?
+2026-04-25 17:36:25 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:36:25 - 
+    select
+        q1_0.id,
+        q1_0.name_qualification 
+    from
+        qualifications q1_0 
+    where
+        q1_0.id=?
+2026-04-25 17:36:25 - 
+    select
+        f1_0.id,
+        f1_0.name_form 
+    from
+        form_educations f1_0 
+    where
+        f1_0.id=?
+2026-04-25 17:36:29 - Securing GET /groups/edit/3
+2026-04-25 17:36:29 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=824E60DDB1B809D07C5FF82AA5195976], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:36:29 - Secured GET /groups/edit/3
+2026-04-25 17:36:29 - Authorizing method invocation ReflectiveMethodInvocation: public com.example.studentgroup.model.Group com.example.studentgroup.service.GroupService.findById(java.lang.Long); target is of class [com.example.studentgroup.service.GroupService]
+2026-04-25 17:36:29 - Authorized method invocation ReflectiveMethodInvocation: public com.example.studentgroup.model.Group com.example.studentgroup.service.GroupService.findById(java.lang.Long); target is of class [com.example.studentgroup.service.GroupService]
+2026-04-25 17:36:29 - 
+    select
+        g1_0.id,
+        g1_0.count_student,
+        g1_0.count_subgroup,
+        g1_0.course,
+        g1_0.faculty,
+        g1_0.id_form_education,
+        g1_0.name,
+        g1_0.id_qualification,
+        g1_0.id_speciality 
+    from
+        groups_table g1_0 
+    where
+        g1_0.id=?
+2026-04-25 17:36:29 - Authorizing method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.SpecialityService.findAll(); target is of class [com.example.studentgroup.service.SpecialityService]
+2026-04-25 17:36:29 - Authorized method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.SpecialityService.findAll(); target is of class [com.example.studentgroup.service.SpecialityService]
+2026-04-25 17:36:29 - 
+    /* <criteria> */ select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0
+2026-04-25 17:36:29 - Authorizing method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.QualificationService.findAll(); target is of class [com.example.studentgroup.service.QualificationService]
+2026-04-25 17:36:29 - Authorized method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.QualificationService.findAll(); target is of class [com.example.studentgroup.service.QualificationService]
+2026-04-25 17:36:29 - 
+    /* <criteria> */ select
+        q1_0.id,
+        q1_0.name_qualification 
+    from
+        qualifications q1_0
+2026-04-25 17:36:29 - Authorizing method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.FormEducationService.findAll(); target is of class [com.example.studentgroup.service.FormEducationService]
+2026-04-25 17:36:29 - Authorized method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.FormEducationService.findAll(); target is of class [com.example.studentgroup.service.FormEducationService]
+2026-04-25 17:36:29 - 
+    /* <criteria> */ select
+        f1_0.id,
+        f1_0.name_form 
+    from
+        form_educations f1_0
+2026-04-25 17:36:30 - Securing GET /groups
+2026-04-25 17:36:30 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=824E60DDB1B809D07C5FF82AA5195976], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:36:30 - Secured GET /groups
+2026-04-25 17:36:30 - Authorizing method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.GroupService.findAll(); target is of class [com.example.studentgroup.service.GroupService]
+2026-04-25 17:36:30 - Authorized method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.GroupService.findAll(); target is of class [com.example.studentgroup.service.GroupService]
+2026-04-25 17:36:30 - 
+    /* <criteria> */ select
+        g1_0.id,
+        g1_0.count_student,
+        g1_0.count_subgroup,
+        g1_0.course,
+        g1_0.faculty,
+        g1_0.id_form_education,
+        g1_0.name,
+        g1_0.id_qualification,
+        g1_0.id_speciality 
+    from
+        groups_table g1_0
+2026-04-25 17:36:30 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:36:30 - 
+    select
+        q1_0.id,
+        q1_0.name_qualification 
+    from
+        qualifications q1_0 
+    where
+        q1_0.id=?
+2026-04-25 17:36:30 - 
+    select
+        f1_0.id,
+        f1_0.name_form 
+    from
+        form_educations f1_0 
+    where
+        f1_0.id=?
+2026-04-25 17:36:30 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:36:30 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:36:30 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:36:30 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:36:30 - 
+    select
+        f1_0.id,
+        f1_0.name_form 
+    from
+        form_educations f1_0 
+    where
+        f1_0.id=?
+2026-04-25 17:36:30 - 
+    select
+        q1_0.id,
+        q1_0.name_qualification 
+    from
+        qualifications q1_0 
+    where
+        q1_0.id=?
+2026-04-25 17:36:33 - Securing GET /
+2026-04-25 17:36:33 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=824E60DDB1B809D07C5FF82AA5195976], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:36:33 - Secured GET /
+2026-04-25 17:36:41 - Securing POST /logout
+2026-04-25 17:36:41 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=824E60DDB1B809D07C5FF82AA5195976], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:36:41 - Logging out [UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=824E60DDB1B809D07C5FF82AA5195976], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:36:41 - Invalidated session 05DBBFFD1016F8AF4D18904FDD97E05C
+2026-04-25 17:36:41 - Redirecting to /login?logout
+2026-04-25 17:36:41 - Securing GET /login?logout
+2026-04-25 17:36:41 - Secured GET /login?logout
+2026-04-25 17:36:41 - Set SecurityContextHolder to anonymous SecurityContext
+2026-04-25 17:36:47 - Securing POST /login
+2026-04-25 17:36:47 - Authenticated user
+2026-04-25 17:36:47 - Changed session id from 78E82AB8A84939CA01E30F63998BFDC4
+2026-04-25 17:36:47 - Replaced CSRF Token
+2026-04-25 17:36:47 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=78E82AB8A84939CA01E30F63998BFDC4], Granted Authorities=[ROLE_USER]]] to HttpSession [org.apache.catalina.session.StandardSessionFacade@5a8d3cbf]
+2026-04-25 17:36:47 - Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=78E82AB8A84939CA01E30F63998BFDC4], Granted Authorities=[ROLE_USER]]
+2026-04-25 17:36:47 - Redirecting to /
+2026-04-25 17:36:47 - Securing GET /
+2026-04-25 17:36:47 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=78E82AB8A84939CA01E30F63998BFDC4], Granted Authorities=[ROLE_USER]]]
+2026-04-25 17:36:47 - Secured GET /
+2026-04-25 17:36:50 - Securing GET /groups
+2026-04-25 17:36:50 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=78E82AB8A84939CA01E30F63998BFDC4], Granted Authorities=[ROLE_USER]]]
+2026-04-25 17:36:50 - Secured GET /groups
+2026-04-25 17:36:50 - Authorizing method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.GroupService.findAll(); target is of class [com.example.studentgroup.service.GroupService]
+2026-04-25 17:36:50 - Authorized method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.GroupService.findAll(); target is of class [com.example.studentgroup.service.GroupService]
+2026-04-25 17:36:50 - 
+    /* <criteria> */ select
+        g1_0.id,
+        g1_0.count_student,
+        g1_0.count_subgroup,
+        g1_0.course,
+        g1_0.faculty,
+        g1_0.id_form_education,
+        g1_0.name,
+        g1_0.id_qualification,
+        g1_0.id_speciality 
+    from
+        groups_table g1_0
+2026-04-25 17:36:50 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:36:50 - 
+    select
+        q1_0.id,
+        q1_0.name_qualification 
+    from
+        qualifications q1_0 
+    where
+        q1_0.id=?
+2026-04-25 17:36:50 - 
+    select
+        f1_0.id,
+        f1_0.name_form 
+    from
+        form_educations f1_0 
+    where
+        f1_0.id=?
+2026-04-25 17:36:50 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:36:50 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:36:50 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:36:50 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:36:50 - 
+    select
+        f1_0.id,
+        f1_0.name_form 
+    from
+        form_educations f1_0 
+    where
+        f1_0.id=?
+2026-04-25 17:36:50 - 
+    select
+        q1_0.id,
+        q1_0.name_qualification 
+    from
+        qualifications q1_0 
+    where
+        q1_0.id=?
+2026-04-25 17:36:53 - Securing GET /
+2026-04-25 17:36:53 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=78E82AB8A84939CA01E30F63998BFDC4], Granted Authorities=[ROLE_USER]]]
+2026-04-25 17:36:53 - Secured GET /
+2026-04-25 17:36:53 - Securing GET /specialities
+2026-04-25 17:36:53 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=78E82AB8A84939CA01E30F63998BFDC4], Granted Authorities=[ROLE_USER]]]
+2026-04-25 17:36:53 - Secured GET /specialities
+2026-04-25 17:36:53 - Authorizing method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.SpecialityService.findAll(); target is of class [com.example.studentgroup.service.SpecialityService]
+2026-04-25 17:36:53 - Authorized method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.SpecialityService.findAll(); target is of class [com.example.studentgroup.service.SpecialityService]
+2026-04-25 17:36:53 - 
+    /* <criteria> */ select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0
+2026-04-25 17:36:56 - Securing GET /specialities/delete/1
+2026-04-25 17:36:56 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=78E82AB8A84939CA01E30F63998BFDC4], Granted Authorities=[ROLE_USER]]]
+2026-04-25 17:36:56 - Secured GET /specialities/delete/1
+2026-04-25 17:36:56 - Authorizing method invocation ReflectiveMethodInvocation: public void com.example.studentgroup.service.SpecialityService.delete(java.lang.Long); target is of class [com.example.studentgroup.service.SpecialityService]
+2026-04-25 17:36:56 - Failed to authorize ReflectiveMethodInvocation: public void com.example.studentgroup.service.SpecialityService.delete(java.lang.Long); target is of class [com.example.studentgroup.service.SpecialityService] with authorization manager org.springframework.security.config.annotation.method.configuration.DeferringObservationAuthorizationManager@7fb4e9f3 and decision ExpressionAuthorizationDecision [granted=false, expressionAttribute=hasRole('ADMIN')]
+2026-04-25 17:36:56 - Securing GET /specialities
+2026-04-25 17:36:56 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=78E82AB8A84939CA01E30F63998BFDC4], Granted Authorities=[ROLE_USER]]]
+2026-04-25 17:36:56 - Secured GET /specialities
+2026-04-25 17:36:56 - Authorizing method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.SpecialityService.findAll(); target is of class [com.example.studentgroup.service.SpecialityService]
+2026-04-25 17:36:56 - Authorized method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.SpecialityService.findAll(); target is of class [com.example.studentgroup.service.SpecialityService]
+2026-04-25 17:36:56 - 
+    /* <criteria> */ select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0
+2026-04-25 17:36:58 - Securing GET /
+2026-04-25 17:36:58 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=78E82AB8A84939CA01E30F63998BFDC4], Granted Authorities=[ROLE_USER]]]
+2026-04-25 17:36:58 - Secured GET /
+2026-04-25 17:36:58 - Securing GET /formeducations
+2026-04-25 17:36:58 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=78E82AB8A84939CA01E30F63998BFDC4], Granted Authorities=[ROLE_USER]]]
+2026-04-25 17:36:58 - Secured GET /formeducations
+2026-04-25 17:36:58 - Authorizing method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.FormEducationService.findAll(); target is of class [com.example.studentgroup.service.FormEducationService]
+2026-04-25 17:36:58 - Authorized method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.FormEducationService.findAll(); target is of class [com.example.studentgroup.service.FormEducationService]
+2026-04-25 17:36:58 - 
+    /* <criteria> */ select
+        f1_0.id,
+        f1_0.name_form 
+    from
+        form_educations f1_0
+2026-04-25 17:36:59 - Securing GET /formeducations/delete/1
+2026-04-25 17:36:59 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=78E82AB8A84939CA01E30F63998BFDC4], Granted Authorities=[ROLE_USER]]]
+2026-04-25 17:36:59 - Secured GET /formeducations/delete/1
+2026-04-25 17:36:59 - Authorizing method invocation ReflectiveMethodInvocation: public void com.example.studentgroup.service.FormEducationService.delete(java.lang.Long); target is of class [com.example.studentgroup.service.FormEducationService]
+2026-04-25 17:36:59 - Failed to authorize ReflectiveMethodInvocation: public void com.example.studentgroup.service.FormEducationService.delete(java.lang.Long); target is of class [com.example.studentgroup.service.FormEducationService] with authorization manager org.springframework.security.config.annotation.method.configuration.DeferringObservationAuthorizationManager@7fb4e9f3 and decision ExpressionAuthorizationDecision [granted=false, expressionAttribute=hasRole('ADMIN')]
+2026-04-25 17:36:59 - Securing GET /formeducations
+2026-04-25 17:36:59 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=78E82AB8A84939CA01E30F63998BFDC4], Granted Authorities=[ROLE_USER]]]
+2026-04-25 17:36:59 - Secured GET /formeducations
+2026-04-25 17:36:59 - Authorizing method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.FormEducationService.findAll(); target is of class [com.example.studentgroup.service.FormEducationService]
+2026-04-25 17:36:59 - Authorized method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.FormEducationService.findAll(); target is of class [com.example.studentgroup.service.FormEducationService]
+2026-04-25 17:36:59 - 
+    /* <criteria> */ select
+        f1_0.id,
+        f1_0.name_form 
+    from
+        form_educations f1_0
+2026-04-25 17:37:01 - Securing GET /formeducations/delete/1
+2026-04-25 17:37:01 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=78E82AB8A84939CA01E30F63998BFDC4], Granted Authorities=[ROLE_USER]]]
+2026-04-25 17:37:01 - Secured GET /formeducations/delete/1
+2026-04-25 17:37:01 - Authorizing method invocation ReflectiveMethodInvocation: public void com.example.studentgroup.service.FormEducationService.delete(java.lang.Long); target is of class [com.example.studentgroup.service.FormEducationService]
+2026-04-25 17:37:01 - Failed to authorize ReflectiveMethodInvocation: public void com.example.studentgroup.service.FormEducationService.delete(java.lang.Long); target is of class [com.example.studentgroup.service.FormEducationService] with authorization manager org.springframework.security.config.annotation.method.configuration.DeferringObservationAuthorizationManager@7fb4e9f3 and decision ExpressionAuthorizationDecision [granted=false, expressionAttribute=hasRole('ADMIN')]
+2026-04-25 17:37:01 - Securing GET /formeducations
+2026-04-25 17:37:01 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=78E82AB8A84939CA01E30F63998BFDC4], Granted Authorities=[ROLE_USER]]]
+2026-04-25 17:37:01 - Secured GET /formeducations
+2026-04-25 17:37:01 - Authorizing method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.FormEducationService.findAll(); target is of class [com.example.studentgroup.service.FormEducationService]
+2026-04-25 17:37:01 - Authorized method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.FormEducationService.findAll(); target is of class [com.example.studentgroup.service.FormEducationService]
+2026-04-25 17:37:01 - 
+    /* <criteria> */ select
+        f1_0.id,
+        f1_0.name_form 
+    from
+        form_educations f1_0
+2026-04-25 17:37:04 - Securing GET /formeducations/delete/1
+2026-04-25 17:37:04 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=78E82AB8A84939CA01E30F63998BFDC4], Granted Authorities=[ROLE_USER]]]
+2026-04-25 17:37:04 - Secured GET /formeducations/delete/1
+2026-04-25 17:37:04 - Authorizing method invocation ReflectiveMethodInvocation: public void com.example.studentgroup.service.FormEducationService.delete(java.lang.Long); target is of class [com.example.studentgroup.service.FormEducationService]
+2026-04-25 17:37:04 - Failed to authorize ReflectiveMethodInvocation: public void com.example.studentgroup.service.FormEducationService.delete(java.lang.Long); target is of class [com.example.studentgroup.service.FormEducationService] with authorization manager org.springframework.security.config.annotation.method.configuration.DeferringObservationAuthorizationManager@7fb4e9f3 and decision ExpressionAuthorizationDecision [granted=false, expressionAttribute=hasRole('ADMIN')]
+2026-04-25 17:37:04 - Securing GET /formeducations
+2026-04-25 17:37:04 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=78E82AB8A84939CA01E30F63998BFDC4], Granted Authorities=[ROLE_USER]]]
+2026-04-25 17:37:04 - Secured GET /formeducations
+2026-04-25 17:37:04 - Authorizing method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.FormEducationService.findAll(); target is of class [com.example.studentgroup.service.FormEducationService]
+2026-04-25 17:37:04 - Authorized method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.FormEducationService.findAll(); target is of class [com.example.studentgroup.service.FormEducationService]
+2026-04-25 17:37:04 - 
+    /* <criteria> */ select
+        f1_0.id,
+        f1_0.name_form 
+    from
+        form_educations f1_0
+2026-04-25 17:37:06 - Securing GET /formeducations/edit/1
+2026-04-25 17:37:06 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=78E82AB8A84939CA01E30F63998BFDC4], Granted Authorities=[ROLE_USER]]]
+2026-04-25 17:37:06 - Secured GET /formeducations/edit/1
+2026-04-25 17:37:06 - Authorizing method invocation ReflectiveMethodInvocation: public com.example.studentgroup.model.FormEducation com.example.studentgroup.service.FormEducationService.findById(java.lang.Long); target is of class [com.example.studentgroup.service.FormEducationService]
+2026-04-25 17:37:06 - Authorized method invocation ReflectiveMethodInvocation: public com.example.studentgroup.model.FormEducation com.example.studentgroup.service.FormEducationService.findById(java.lang.Long); target is of class [com.example.studentgroup.service.FormEducationService]
+2026-04-25 17:37:06 - 
+    select
+        f1_0.id,
+        f1_0.name_form 
+    from
+        form_educations f1_0 
+    where
+        f1_0.id=?
+2026-04-25 17:37:09 - Securing POST /formeducations/update/1
+2026-04-25 17:37:09 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=78E82AB8A84939CA01E30F63998BFDC4], Granted Authorities=[ROLE_USER]]]
+2026-04-25 17:37:09 - Secured POST /formeducations/update/1
+2026-04-25 17:37:09 - Authorizing method invocation ReflectiveMethodInvocation: public com.example.studentgroup.model.FormEducation com.example.studentgroup.service.FormEducationService.update(java.lang.Long,com.example.studentgroup.model.FormEducation); target is of class [com.example.studentgroup.service.FormEducationService]
+2026-04-25 17:37:09 - Failed to authorize ReflectiveMethodInvocation: public com.example.studentgroup.model.FormEducation com.example.studentgroup.service.FormEducationService.update(java.lang.Long,com.example.studentgroup.model.FormEducation); target is of class [com.example.studentgroup.service.FormEducationService] with authorization manager org.springframework.security.config.annotation.method.configuration.DeferringObservationAuthorizationManager@7fb4e9f3 and decision ExpressionAuthorizationDecision [granted=false, expressionAttribute=hasRole('ADMIN')]
+2026-04-25 17:37:11 - Securing GET /formeducations
+2026-04-25 17:37:11 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=78E82AB8A84939CA01E30F63998BFDC4], Granted Authorities=[ROLE_USER]]]
+2026-04-25 17:37:11 - Secured GET /formeducations
+2026-04-25 17:37:11 - Authorizing method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.FormEducationService.findAll(); target is of class [com.example.studentgroup.service.FormEducationService]
+2026-04-25 17:37:11 - Authorized method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.FormEducationService.findAll(); target is of class [com.example.studentgroup.service.FormEducationService]
+2026-04-25 17:37:11 - 
+    /* <criteria> */ select
+        f1_0.id,
+        f1_0.name_form 
+    from
+        form_educations f1_0
+2026-04-25 17:37:12 - Securing GET /
+2026-04-25 17:37:12 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=78E82AB8A84939CA01E30F63998BFDC4], Granted Authorities=[ROLE_USER]]]
+2026-04-25 17:37:12 - Secured GET /
+2026-04-25 17:37:14 - Securing POST /logout
+2026-04-25 17:37:14 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=78E82AB8A84939CA01E30F63998BFDC4], Granted Authorities=[ROLE_USER]]]
+2026-04-25 17:37:14 - Logging out [UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=user, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=78E82AB8A84939CA01E30F63998BFDC4], Granted Authorities=[ROLE_USER]]]
+2026-04-25 17:37:14 - Invalidated session FABFD4FEA59AC0D90BD86E4C8FD6BCA1
+2026-04-25 17:37:14 - Redirecting to /login?logout
+2026-04-25 17:37:14 - Securing GET /login?logout
+2026-04-25 17:37:14 - Secured GET /login?logout
+2026-04-25 17:37:14 - Set SecurityContextHolder to anonymous SecurityContext
+2026-04-25 17:37:22 - Securing POST /login
+2026-04-25 17:37:22 - Authenticated user
+2026-04-25 17:37:22 - Changed session id from 06EDEEBC0F351FF0D87AEF25B4FDDEE8
+2026-04-25 17:37:22 - Replaced CSRF Token
+2026-04-25 17:37:22 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=06EDEEBC0F351FF0D87AEF25B4FDDEE8], Granted Authorities=[ROLE_ADMIN]]] to HttpSession [org.apache.catalina.session.StandardSessionFacade@63aed8bb]
+2026-04-25 17:37:22 - Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=06EDEEBC0F351FF0D87AEF25B4FDDEE8], Granted Authorities=[ROLE_ADMIN]]
+2026-04-25 17:37:22 - Redirecting to /
+2026-04-25 17:37:22 - Securing GET /
+2026-04-25 17:37:22 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=06EDEEBC0F351FF0D87AEF25B4FDDEE8], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:37:22 - Secured GET /
+2026-04-25 17:37:23 - Securing GET /qualifications
+2026-04-25 17:37:23 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=06EDEEBC0F351FF0D87AEF25B4FDDEE8], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:37:23 - Secured GET /qualifications
+2026-04-25 17:37:23 - Authorizing method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.QualificationService.findAll(); target is of class [com.example.studentgroup.service.QualificationService]
+2026-04-25 17:37:23 - Authorized method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.QualificationService.findAll(); target is of class [com.example.studentgroup.service.QualificationService]
+2026-04-25 17:37:23 - 
+    /* <criteria> */ select
+        q1_0.id,
+        q1_0.name_qualification 
+    from
+        qualifications q1_0
+2026-04-25 17:37:25 - Securing GET /qualifications/edit/1
+2026-04-25 17:37:25 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=06EDEEBC0F351FF0D87AEF25B4FDDEE8], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:37:25 - Secured GET /qualifications/edit/1
+2026-04-25 17:37:25 - Authorizing method invocation ReflectiveMethodInvocation: public com.example.studentgroup.model.Qualification com.example.studentgroup.service.QualificationService.findById(java.lang.Long); target is of class [com.example.studentgroup.service.QualificationService]
+2026-04-25 17:37:25 - Authorized method invocation ReflectiveMethodInvocation: public com.example.studentgroup.model.Qualification com.example.studentgroup.service.QualificationService.findById(java.lang.Long); target is of class [com.example.studentgroup.service.QualificationService]
+2026-04-25 17:37:25 - 
+    select
+        q1_0.id,
+        q1_0.name_qualification 
+    from
+        qualifications q1_0 
+    where
+        q1_0.id=?
+2026-04-25 17:37:26 - Securing POST /qualifications/update/1
+2026-04-25 17:37:26 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=06EDEEBC0F351FF0D87AEF25B4FDDEE8], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:37:26 - Secured POST /qualifications/update/1
+2026-04-25 17:37:26 - Authorizing method invocation ReflectiveMethodInvocation: public com.example.studentgroup.model.Qualification com.example.studentgroup.service.QualificationService.update(java.lang.Long,com.example.studentgroup.model.Qualification); target is of class [com.example.studentgroup.service.QualificationService]
+2026-04-25 17:37:26 - Authorized method invocation ReflectiveMethodInvocation: public com.example.studentgroup.model.Qualification com.example.studentgroup.service.QualificationService.update(java.lang.Long,com.example.studentgroup.model.Qualification); target is of class [com.example.studentgroup.service.QualificationService]
+2026-04-25 17:37:26 - 
+    select
+        q1_0.id,
+        q1_0.name_qualification 
+    from
+        qualifications q1_0 
+    where
+        q1_0.id=?
+2026-04-25 17:37:26 - 
+    /* update
+        for com.example.studentgroup.model.Qualification */update qualifications 
+    set
+        name_qualification=? 
+    where
+        id=?
+2026-04-25 17:37:26 - Securing GET /qualifications
+2026-04-25 17:37:26 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=06EDEEBC0F351FF0D87AEF25B4FDDEE8], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:37:26 - Secured GET /qualifications
+2026-04-25 17:37:26 - Authorizing method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.QualificationService.findAll(); target is of class [com.example.studentgroup.service.QualificationService]
+2026-04-25 17:37:26 - Authorized method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.QualificationService.findAll(); target is of class [com.example.studentgroup.service.QualificationService]
+2026-04-25 17:37:26 - 
+    /* <criteria> */ select
+        q1_0.id,
+        q1_0.name_qualification 
+    from
+        qualifications q1_0
+2026-04-25 17:37:28 - Securing GET /qualifications/edit/1
+2026-04-25 17:37:28 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=06EDEEBC0F351FF0D87AEF25B4FDDEE8], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:37:28 - Secured GET /qualifications/edit/1
+2026-04-25 17:37:28 - Authorizing method invocation ReflectiveMethodInvocation: public com.example.studentgroup.model.Qualification com.example.studentgroup.service.QualificationService.findById(java.lang.Long); target is of class [com.example.studentgroup.service.QualificationService]
+2026-04-25 17:37:28 - Authorized method invocation ReflectiveMethodInvocation: public com.example.studentgroup.model.Qualification com.example.studentgroup.service.QualificationService.findById(java.lang.Long); target is of class [com.example.studentgroup.service.QualificationService]
+2026-04-25 17:37:28 - 
+    select
+        q1_0.id,
+        q1_0.name_qualification 
+    from
+        qualifications q1_0 
+    where
+        q1_0.id=?
+2026-04-25 17:37:29 - Securing POST /qualifications/update/1
+2026-04-25 17:37:29 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=06EDEEBC0F351FF0D87AEF25B4FDDEE8], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:37:29 - Secured POST /qualifications/update/1
+2026-04-25 17:37:29 - Authorizing method invocation ReflectiveMethodInvocation: public com.example.studentgroup.model.Qualification com.example.studentgroup.service.QualificationService.update(java.lang.Long,com.example.studentgroup.model.Qualification); target is of class [com.example.studentgroup.service.QualificationService]
+2026-04-25 17:37:29 - Authorized method invocation ReflectiveMethodInvocation: public com.example.studentgroup.model.Qualification com.example.studentgroup.service.QualificationService.update(java.lang.Long,com.example.studentgroup.model.Qualification); target is of class [com.example.studentgroup.service.QualificationService]
+2026-04-25 17:37:29 - 
+    select
+        q1_0.id,
+        q1_0.name_qualification 
+    from
+        qualifications q1_0 
+    where
+        q1_0.id=?
+2026-04-25 17:37:29 - 
+    /* update
+        for com.example.studentgroup.model.Qualification */update qualifications 
+    set
+        name_qualification=? 
+    where
+        id=?
+2026-04-25 17:37:29 - Securing GET /qualifications
+2026-04-25 17:37:29 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=06EDEEBC0F351FF0D87AEF25B4FDDEE8], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:37:29 - Secured GET /qualifications
+2026-04-25 17:37:29 - Authorizing method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.QualificationService.findAll(); target is of class [com.example.studentgroup.service.QualificationService]
+2026-04-25 17:37:29 - Authorized method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.QualificationService.findAll(); target is of class [com.example.studentgroup.service.QualificationService]
+2026-04-25 17:37:29 - 
+    /* <criteria> */ select
+        q1_0.id,
+        q1_0.name_qualification 
+    from
+        qualifications q1_0
+2026-04-25 17:37:32 - Securing GET /
+2026-04-25 17:37:32 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=06EDEEBC0F351FF0D87AEF25B4FDDEE8], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:37:32 - Secured GET /
+2026-04-25 17:37:33 - Securing GET /groups
+2026-04-25 17:37:33 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=06EDEEBC0F351FF0D87AEF25B4FDDEE8], Granted Authorities=[ROLE_ADMIN]]]
+2026-04-25 17:37:33 - Secured GET /groups
+2026-04-25 17:37:33 - Authorizing method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.GroupService.findAll(); target is of class [com.example.studentgroup.service.GroupService]
+2026-04-25 17:37:33 - Authorized method invocation ReflectiveMethodInvocation: public java.util.List com.example.studentgroup.service.GroupService.findAll(); target is of class [com.example.studentgroup.service.GroupService]
+2026-04-25 17:37:33 - 
+    /* <criteria> */ select
+        g1_0.id,
+        g1_0.count_student,
+        g1_0.count_subgroup,
+        g1_0.course,
+        g1_0.faculty,
+        g1_0.id_form_education,
+        g1_0.name,
+        g1_0.id_qualification,
+        g1_0.id_speciality 
+    from
+        groups_table g1_0
+2026-04-25 17:37:33 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:37:33 - 
+    select
+        q1_0.id,
+        q1_0.name_qualification 
+    from
+        qualifications q1_0 
+    where
+        q1_0.id=?
+2026-04-25 17:37:33 - 
+    select
+        f1_0.id,
+        f1_0.name_form 
+    from
+        form_educations f1_0 
+    where
+        f1_0.id=?
+2026-04-25 17:37:33 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:37:33 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:37:33 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:37:33 - 
+    select
+        s1_0.id,
+        s1_0.name_speciality,
+        s1_0.profile 
+    from
+        specialities s1_0 
+    where
+        s1_0.id=?
+2026-04-25 17:37:33 - 
+    select
+        f1_0.id,
+        f1_0.name_form 
+    from
+        form_educations f1_0 
+    where
+        f1_0.id=?
+2026-04-25 17:37:33 - 
+    select
+        q1_0.id,
+        q1_0.name_qualification 
+    from
+        qualifications q1_0 
+    where
+        q1_0.id=?
